@@ -2,8 +2,6 @@
 
 > 統一調度 AI PR 審查機器人的收斂層。 內容對應 `master` 分支；程式碼連結皆指向本倉庫，Mermaid 圖表由 GitHub 直接渲染。
 
-**原始碼**：[mikeah2011/maestro](https://github.com/mikeah2011/maestro) ｜ **設計文件**：[docs/DESIGN.md](https://github.com/mikeah2011/maestro/blob/master/docs/DESIGN.md) ｜ **README**：[README.md](https://github.com/mikeah2011/maestro/blob/master/README.md)
-
 ---
 
 ### 總覽與指南
